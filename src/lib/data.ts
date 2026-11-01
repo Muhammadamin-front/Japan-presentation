@@ -3,12 +3,16 @@
 
 /** Ismingiz va guruhingizni yozing — bo‘sh qolsa, ko‘rsatilmaydi. */
 export const PRESENTER = {
-  name: "",
-  group: "",
-  course: "Iqtisodiyot fanidan taqdimot",
+  name: "Toyirova Dilorom",
+  group: "85-25 I guruh",
+  university: "Farg‘ona davlat texnika universiteti",
+  faculty: "Ishlab chiqarishda boshqaruv fakulteti",
+  subject: "Iqtisodiyotda siyosat",
+  course: "«Iqtisodiyotda siyosat» fanidan taqdimot",
 }
 
 export type SectionId =
+  | "muqova"
   | "kirish"
   | "nippon"
   | "raqamlar"
@@ -21,6 +25,7 @@ export type SectionId =
   | "xulosa"
 
 export const SECTIONS: { id: SectionId; label: string; jp: string }[] = [
+  { id: "muqova", label: "Muqova", jp: "表紙" },
   { id: "kirish", label: "Kirish", jp: "序" },
   { id: "nippon", label: "Nippon", jp: "日本" },
   { id: "raqamlar", label: "Raqamlarda", jp: "数" },

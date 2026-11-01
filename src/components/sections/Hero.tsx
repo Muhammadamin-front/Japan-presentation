@@ -67,8 +67,7 @@ export function Hero() {
 
           <div className="flex flex-wrap items-end justify-between gap-4 text-dilute" data-rev style={delay(600)}>
             <p className="text-sm">
-              {PRESENTER.course} · 2026
-              {PRESENTER.name && <span className="text-depth"> · {PRESENTER.name}</span>}
+              {PRESENTER.course} · 2026 · <span className="text-depth">{PRESENTER.name}</span>, {PRESENTER.group}
             </p>
           </div>
         </div>

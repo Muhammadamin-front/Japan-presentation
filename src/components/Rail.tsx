@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react"
-import { Bot, Droplet, Factory, Flag, History, House, Mountain, Sunrise, TrendingDown, Waves, type LucideIcon } from "lucide-react"
+import { BookOpen, Bot, Droplet, Factory, Flag, History, House, Mountain, Sunrise, TrendingDown, Waves, type LucideIcon } from "lucide-react"
 import { PRESENTER, SECTIONS, type SectionId } from "@/lib/data"
 import { onScrollY, scrollToId } from "@/lib/scroll"
 import { cn } from "@/lib/utils"
 import { Seal } from "./Seal"
 
 const ICONS: Record<SectionId, LucideIcon> = {
+  muqova: BookOpen,
   kirish: House,
   nippon: Mountain,
   raqamlar: Droplet,
@@ -46,7 +47,7 @@ export function Rail() {
   return (
     <>
       <aside className="fixed inset-y-0 left-0 z-40 hidden w-[var(--rail)] flex-col border-r border-mist bg-paper lg:flex">
-        <a href="#kirish" onClick={(e) => (e.preventDefault(), scrollToId("kirish"))} className="flex flex-col items-center gap-3 px-6 pt-8 pb-7">
+        <a href="#muqova" onClick={(e) => (e.preventDefault(), scrollToId("muqova"))} className="flex flex-col items-center gap-3 px-6 pt-8 pb-7">
           <Seal className="size-16" />
           <span className="label text-depth">Nippon keizai</span>
           <span className="jp -mt-2 text-sm text-dilute">日本経済</span>
